@@ -1,0 +1,21 @@
+
+name: Basic CI Workflow
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Message
+        run: echo "Hello! GitHub Actions is working."
+
+      - name: Check Repository Files
+        run: ls -la
+
+      - name: Display Date
+        run: date
